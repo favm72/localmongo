@@ -1,0 +1,16 @@
+{
+  "name": "localmongo-client-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runs the official MongoDB Node.js driver against LocalMongo and reports which features work",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.0"
+  }
+}

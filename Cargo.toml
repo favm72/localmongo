@@ -1,0 +1,40 @@
+[workspace]
+resolver = "3"
+members = ["crates/wire", "crates/engine", "crates/server", "crates/cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.85"
+
+[workspace.dependencies]
+localmongo-wire = { path = "crates/wire" }
+localmongo-engine = { path = "crates/engine" }
+localmongo-server = { path = "crates/server" }
+bson = { version = "3.1", features = ["serde", "serde_json-1"] }
+bytes = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "macros", "sync", "time", "signal"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+redb = "5"
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2"
+anyhow = "1"
+regex = "1"
+parking_lot = "0.12"
+directories = "6"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+crc32c = "0.6"
+rand = "0.9"
+mongodb = "3"
+tempfile = "3"
+hmac = "0.13"
+sha1 = "0.11"
+sha2 = "0.11"
+md-5 = "0.11"
+pbkdf2 = { version = "0.13", features = ["hmac"] }
+base64 = "0.22"

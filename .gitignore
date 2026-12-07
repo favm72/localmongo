@@ -1,0 +1,12 @@
+/target
+**/bin/
+**/obj/
+*.redb
+node_modules/
+.venv/
+__pycache__/
+tests/clients/.results/
+
+# Only the root README is published; other Markdown (drafts, working notes) stays local
+*.md
+!/README.md

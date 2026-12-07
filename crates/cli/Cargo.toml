@@ -1,0 +1,27 @@
+[package]
+name = "localmongo"
+description = "LocalMongo: a lightweight, MongoDB-compatible local database"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "localmongo"
+path = "src/main.rs"
+
+[dependencies]
+localmongo-wire.workspace = true
+localmongo-engine.workspace = true
+localmongo-server.workspace = true
+bson.workspace = true
+tokio.workspace = true
+clap.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+directories.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

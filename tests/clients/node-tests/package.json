@@ -1,0 +1,17 @@
+{
+  "name": "localmongo-tests-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Example: Node.js tests (built-in test runner) that run against a throwaway, in-memory LocalMongo server",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=21"
+  },
+  "dependencies": {
+    "bson": "^7.3.4",
+    "mongodb": "^7.10.0"
+  }
+}

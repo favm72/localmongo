@@ -1,0 +1,13 @@
+[package]
+name = "localmongo-wire"
+description = "MongoDB wire protocol framing (OP_MSG, OP_QUERY, OP_REPLY)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bson.workspace = true
+bytes.workspace = true
+tokio-util.workspace = true
+crc32c.workspace = true
+thiserror.workspace = true

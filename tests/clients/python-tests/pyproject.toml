@@ -1,0 +1,20 @@
+[project]
+name = "localmongo-tests-python"
+version = "0.1.0"
+description = "Example: pytest tests that run against a throwaway, in-memory LocalMongo server"
+requires-python = ">=3.12"
+dependencies = [
+    "pymongo>=4.20.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-xdist>=3.8.0",
+]

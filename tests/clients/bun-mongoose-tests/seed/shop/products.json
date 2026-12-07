@@ -1,0 +1,5 @@
+[
+  { "_id": { "$oid": "65a1b2c3d4e5f60718293a01" }, "Name": "Desk Lamp",   "Category": "home",   "Price": 19.99, "Stock": 12, "Tags": ["light", "desk"] },
+  { "_id": { "$oid": "65a1b2c3d4e5f60718293a02" }, "Name": "Office Chair", "Category": "office", "Price": 149.0, "Stock": 3,  "Tags": ["chair"] },
+  { "_id": { "$oid": "65a1b2c3d4e5f60718293a03" }, "Name": "Notebook",     "Category": "office", "Price": 2.5,   "Stock": 200, "Tags": ["paper"] }
+]
